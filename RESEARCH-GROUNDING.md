@@ -11,8 +11,29 @@ Trigger it whenever a decision in the interview (INTERVIEW-METHOD.md) hinges on 
 1. **Write a tight brief**, not an open-ended topic. State exactly what's already known/decided, exactly what question needs answering, and what would make an answer "good enough" to fold back into the decision. A vague brief produces a vague, hard-to-use report.
 2. **Fan out**, if your environment supports background/parallel agent execution — one focused research task per sub-question, run concurrently rather than sequentially. If it doesn't, do the searches yourself, one at a time, but keep them just as tightly scoped.
 3. **Cite sources.** Every concrete number or claim should trace to something checkable (a named source, article, dataset) — or be explicitly labeled a reasoned estimate when no good source exists. Never blend the two without marking which is which.
-4. **Write findings to a durable file**, not just chat — a `research/<topic>.md` report in the project, even a short one. This is what makes the grounding reusable later (by a ticket, an ADR, or a future session) instead of evaporating at the end of the conversation.
+4. **Write findings to a durable file**, not just chat. Use the project's existing `research/` structure when present; otherwise create one with the shape below. This is what makes the grounding reusable later (by a ticket, an ADR, or a future session) instead of evaporating at the end of the conversation.
 5. **Fold back into the decision immediately** — once the research lands, return to the interview at the exact point it was paused and resolve the open question with the new data in hand, rather than treating the research as a side quest that ends the session's momentum.
+
+## Research folder shape
+
+Keep Markdown as the primary format. Optimize context weight with routing and summaries, not by merging everything into one file.
+
+```text
+research/
+  README.md
+  00-synthesis/
+  10-competitive-landscape/
+  20-product-taxonomy/
+  30-source-studies/
+```
+
+- `README.md`: required index. One-line purpose per file, plus "read only relevant files" guidance.
+- `00-synthesis/`: distilled conclusions, market framing, positioning, monetization, integration fit.
+- `10-competitive-landscape/`: competitors, adjacent tools, served markets, market maps.
+- `20-product-taxonomy/`: schemas, decision trees, heuristics, onboarding checklists, product logic.
+- `30-source-studies/`: raw studies, PDFs, charts, screenshots, transcripts, and extracted source notes.
+
+For a new report, pick the narrowest folder that matches its use. Put a short "Key takeaways" section at the top of any long file. Keep raw evidence under `30-source-studies/` and fold only the conclusion into `00-synthesis/` or the live decision doc.
 
 ## Confidence labeling
 
