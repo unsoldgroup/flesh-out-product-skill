@@ -62,3 +62,7 @@ MIT — see [`LICENSE`](LICENSE).
 
 - [**bug-reporter**](https://github.com/alunsoldantarctica/bug-reporter) — adapter-first bug reporter with optional voice, element capture, PostHog replay links, and Linear filing
 - [**mail-index**](https://github.com/alunsoldantarctica/mail-index) — a local, agent-queryable mail intelligence layer: progressive mailbox index + MCP server giving AI agents recall over your email without handing them the keys
+
+## About
+
+Built by **Al Ste-Marie**, founder at [Unsold Group](https://unsold.group). If you're a penguin fanatic, check out [Unsold Antarctica](https://unsoldantarctica.com); if you're planning the trip of a lifetime, get it covered at [Expedition Insure](https://expedition.insure).
