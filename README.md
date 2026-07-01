@@ -62,7 +62,3 @@ MIT — see [`LICENSE`](LICENSE).
 
 - [**bug-reporter**](https://github.com/alunsoldantarctica/bug-reporter) — adapter-first bug reporter with optional voice, element capture, PostHog replay links, and Linear filing
 - [**mail-index**](https://github.com/alunsoldantarctica/mail-index) — a local, agent-queryable mail intelligence layer: progressive mailbox index + MCP server giving AI agents recall over your email without handing them the keys
-- [**expedition-insure-embed**](https://github.com/alunsoldantarctica/expedition-insure-embed) — embedded insurance widget, integration examples and LLM instructions
-- [**telegram-mini-apps-maps**](https://github.com/alunsoldantarctica/telegram-mini-apps-maps) — Telegram Mini Apps for interactive map recommendations, Cloudflare-hosted
-- [**eagle-cloudinary-uploader**](https://github.com/alunsoldantarctica/eagle-cloudinary-uploader) — Eagle plugin for batch-uploading images to Cloudinary with metadata preservation
-- [**social-pipeline**](https://github.com/alunsoldantarctica/social-pipeline)
