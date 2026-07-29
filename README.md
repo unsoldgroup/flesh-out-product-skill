@@ -9,7 +9,7 @@ Fully self-contained: every technique it needs (the interview discipline, docume
 Drop this repo into your skills directory so the loader picks up `SKILL.md`:
 
 ```bash
-git clone https://github.com/alunsoldantarctica/flesh-out-product-skill.git ~/.agents/skills/flesh-out-product
+git clone https://github.com/unsoldgroup/flesh-out-product-skill.git ~/.agents/skills/flesh-out-product
 ln -s ~/.agents/skills/flesh-out-product ~/.claude/skills/flesh-out-product
 ```
 
@@ -28,6 +28,24 @@ Runs a loop, described in full in [`SKILL.md`](SKILL.md):
 7. **Cold-audit the full batch** before calling it ready — independent reviewers with zero conversation context re-check every ticket. See [`COLD-AUDIT-WORKFLOW.md`](COLD-AUDIT-WORKFLOW.md).
 
 Every resolved decision gets written immediately into living docs — a `CONTEXT.md` glossary ([format](CONTEXT-FORMAT.md)), a roadmap, and ADRs for decisions that are hard-to-reverse, surprising, and a real trade-off ([format](ADR-FORMAT.md)) — never left to live only in chat.
+
+## How it extends `grill-me`
+
+Matt Pocock's [`grill-me`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) is a focused interview for sharpening a plan or design. `flesh-out-product` builds on that one-question-at-a-time discipline and carries it through a complete product-definition workflow:
+
+- **Maps the whole product before drilling down.** Every user flow is inventoried and agreed as a whole before any one journey is explored in depth, preventing scope from expanding invisibly.
+- **Separates foundational product decisions from domain questions.** It asks only 2-3 sharp business questions up front, then resolves detailed behavior flow-by-flow.
+- **Keeps the interview anchored to the current journey.** Questions follow the user flow in order instead of jumping between unrelated product, data, and implementation topics.
+- **Creates a durable domain model.** Resolved terminology is written into `CONTEXT.md` immediately, with ADRs reserved for consequential, hard-to-reverse decisions.
+- **Grounds uncertain decisions in evidence.** When reasoning alone is insufficient, it adds focused research with cited sources and explicit confidence.
+- **Turns decisions into implementation-ready work.** Resolved epics become tracker-agnostic tickets with context, objective acceptance criteria, dependencies, and explicit exclusions.
+- **Keeps the specification current.** Existing tickets are amended when later decisions expand their scope instead of leaving stale or duplicate work behind.
+- **Cold-audits the result.** Fresh-context reviewers check the complete ticket batch for ambiguity, missing acceptance criteria, conflicting assumptions, and unticketed dependencies.
+- **Works as a self-contained workflow.** The research, documentation, ticketing, and audit methods are included without requiring a particular tracker or the upstream skills to be installed.
+
+> `grill-me` sharpens your thinking. `flesh-out-product` carries that discipline from idea to domain model, roadmap, and audited implementation-ready tickets.
+
+`flesh-out-product` is an independent adaptation, not an official Matt Pocock skill. See [Credits](#credits) and [`UPSTREAM-CREDITS.md`](UPSTREAM-CREDITS.md) for its full lineage.
 
 ## Files
 
@@ -60,8 +78,8 @@ MIT — see [`LICENSE`](LICENSE).
 
 ## Other public repos
 
-- [**bug-reporter**](https://github.com/alunsoldantarctica/bug-reporter) — adapter-first bug reporter with optional voice, element capture, PostHog replay links, and Linear filing
-- [**mail-index**](https://github.com/alunsoldantarctica/mail-index) — a local, agent-queryable mail intelligence layer: progressive mailbox index + MCP server giving AI agents recall over your email without handing them the keys
+- [**bug-reporter**](https://github.com/unsoldgroup/bug-reporter) — adapter-first bug reporter with optional voice, element capture, PostHog replay links, and Linear filing
+- [**mail-index**](https://github.com/unsoldgroup/mail-index) — a local, agent-queryable mail intelligence layer: progressive mailbox index + MCP server giving AI agents recall over your email without handing them the keys
 
 ## About
 
