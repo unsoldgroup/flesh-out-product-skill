@@ -7,6 +7,7 @@ Unlike a plugin that vendors verbatim copies, `flesh-out-product` **adapts** tec
 | File(s) here | Adapted from | Upstream repo | License |
 |---|---|---|---|
 | `INTERVIEW-METHOD.md`, `CONTEXT-FORMAT.md`, `ADR-FORMAT.md` | Matt Pocock's `grill-with-docs` | `https://github.com/mattpocock/skills` — path `skills/engineering/grill-with-docs/` | MIT (Copyright © Matt Pocock) |
+| SKILL.md's destination (step 1), "not yet specified" fog (step 3), "Too big for one session"; `INTERVIEW-METHOD.md`'s "Never answer the human's side" | Matt Pocock's `wayfinder` | `https://github.com/mattpocock/skills` — path `skills/engineering/wayfinder/` | MIT (Copyright © Matt Pocock) |
 | SKILL.md's "Visual review artifact" section | Kun Chen (kunchenguid)'s `lavish` / `lavish-axi` | `https://github.com/kunchenguid/lavish` | MIT (Copyright © Kun Chen) |
 | `TICKET-FORMAT.md`, `COLD-AUDIT-WORKFLOW.md` | alunsoldantarctica's `linear-ops` ticket-writing pattern, generalized beyond Linear | (private/local pattern, no public repo) | — |
 
@@ -38,7 +39,7 @@ Reconcile manually — don't auto-overwrite. This skill's versions are deliberat
 
 After reconciling, update this file's source commit/date reference so the next refresh knows the baseline.
 
-**Last reconciled:** 2026-07-01 (initial authoring, adapted during a live session — not yet diffed against a second upstream snapshot).
+**Last reconciled:** 2026-08-03 — pulled four techniques from Matt Pocock's newly-graduated `wayfinder` (destination, fog of war, HITL guardrail, the too-big-for-one-session handoff). `grill-with-docs` and `lavish` not re-diffed this round. Note that `wayfinder` is the stage *upstream* of this skill: it resolves **decision** tickets, this skill emits **implementation** tickets.
 
 ## License preservation
 

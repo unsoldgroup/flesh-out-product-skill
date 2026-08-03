@@ -19,9 +19,9 @@ ln -s ~/.agents/skills/flesh-out-product ~/.claude/skills/flesh-out-product
 
 Runs a loop, described in full in [`SKILL.md`](SKILL.md):
 
-1. **Intake** — the idea, plus any existing research or codebase, read before anything is asked.
+1. **Intake, then name the destination** — the idea, plus any existing research or codebase, read before anything is asked; then one or two lines on what "done" looks like, agreed before any other question. The destination fixes the scope.
 2. **Force foundational decisions, sparingly** — 2-3 sharp multiple-choice questions, each with a recommended answer, only for genuine business/product forks nobody else can decide.
-3. **List every user flow before deepening any one** — an ordered walkthrough, agreed as a whole, before going deep on a single flow.
+3. **Map the flows in breadth before deepening any one** — an ordered walkthrough, agreed as a whole, before going deep on a single flow. Flows you can't yet state sharply are parked as "not yet specified" rather than invented.
 4. **Grill flow-by-flow, one open question at a time** — never jump between disconnected topics mid-flow. See [`INTERVIEW-METHOD.md`](INTERVIEW-METHOD.md).
 5. **Ground decisions in real data** when domain reasoning alone isn't enough. See [`RESEARCH-GROUNDING.md`](RESEARCH-GROUNDING.md).
 6. **Ticket resolved epics as you go**, in whichever tracker fits the user's stack (Linear, GitHub Issues, or plain files) — sized for a cold implementer. See [`TICKET-FORMAT.md`](TICKET-FORMAT.md).
@@ -33,7 +33,8 @@ Every resolved decision gets written immediately into living docs — a `CONTEXT
 
 Matt Pocock's [`grill-me`](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md) is a focused interview for sharpening a plan or design. `flesh-out-product` builds on that one-question-at-a-time discipline and carries it through a complete product-definition workflow:
 
-- **Maps the whole product before drilling down.** Every user flow is inventoried and agreed as a whole before any one journey is explored in depth, preventing scope from expanding invisibly.
+- **Names the destination first.** One or two lines on what reaching the end looks like, agreed before any other question — so every later scope call is decided against it rather than re-argued.
+- **Maps the product in breadth before drilling down.** The user flows are inventoried and agreed as a whole before any one journey is explored in depth, preventing scope from expanding invisibly. Flows that can't yet be stated sharply are parked as "not yet specified" and graduate later, so the map is never padded with invented ones.
 - **Separates foundational product decisions from domain questions.** It asks only 2-3 sharp business questions up front, then resolves detailed behavior flow-by-flow.
 - **Keeps the interview anchored to the current journey.** Questions follow the user flow in order instead of jumping between unrelated product, data, and implementation topics.
 - **Creates a durable domain model.** Resolved terminology is written into `CONTEXT.md` immediately, with ADRs reserved for consequential, hard-to-reverse decisions.
@@ -63,6 +64,7 @@ Matt Pocock's [`grill-me`](https://github.com/mattpocock/skills/blob/main/skills
 ## Credits
 
 - Interview discipline + `CONTEXT.md`/ADR format adapted from **Matt Pocock**'s `grill-with-docs` skill ([mattpocock/skills](https://github.com/mattpocock/skills), MIT).
+- The destination, the "not yet specified" fog, and the human-in-the-loop guardrail adapted from **Matt Pocock**'s `wayfinder` skill (same repo, MIT). Wayfinder is the stage upstream of this one — it resolves *decision* tickets, this skill emits *implementation* tickets.
 - Visual-artifact review loop referenced from **Kun Chen (kunchenguid)**'s `lavish` skill ([kunchenguid/lavish](https://github.com/kunchenguid/lavish), MIT).
 - Ticket-scoping discipline adapted from a `linear-ops` ticket-writing pattern, generalized beyond Linear.
 
